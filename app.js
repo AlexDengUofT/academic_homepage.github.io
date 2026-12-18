@@ -1,11 +1,11 @@
 const grants = [
- ['2027.01 – 2029.12',['NSFC Young Scientists Fund (C)','国家自然科学基金青年科学基金项目（C类）'],['Travel utility and the balance of supply and demand when high-speed maglev enters a transport corridor','高速磁浮接入交通走廊的出行效用重构与供需适配方法'],['National Natural Science Foundation of China · No. 52602551 · Awarded','国家自然科学基金委员会 · 52602551 · 已获资助']],
- ['2025.12 –',['Shanghai Pujiang Project (Category A)','上海市白玉兰人才计划浦江项目（A类）'],['Assessing and managing flexibility in car travel using multiple sources of spatial and temporal data','融合多源时空数据的小汽车出行可调节性与调节方法研究'],['Shanghai Municipal Science and Technology Commission · No. 25PJA142','上海市科学技术委员会 · 25PJA142']],
- ['2026.05 –',['Shanghai Magnolia Talent Program · Young Talent Project','上海市白玉兰人才计划青年项目'],['Shanghai Municipal Science and Technology Commission','上海市科学技术委员会']],
- [['Completed','已结题'],['Planning and engineering strategy for the State Key Laboratory of High-Speed Maglev Transportation Technology','高速磁浮运载技术全国重点实验室建设规划与工程化推进策略'],['CRRC Qingdao Sifang · Core team member','中车青岛四方机车车辆股份有限公司 · 主要参与']],
- ['2024.09 – 2025.06',['The future of high-speed ground transportation','面向未来的地面高速交通发展研究'],['China International Engineering Consulting Corporation · Team member','中国国际工程咨询有限公司 · 参与']],
- ['2021.07 – 2022.11',['Integrated transport planning and the 14th Five-Year Action Plan for Jiading New Town, Shanghai','上海嘉定新城综合交通规划和“十四五”行动方案'],['Jiading District Transportation Commission · Team member','上海市嘉定区交通委员会 · 参与']],
- ['2020.09 – 2020.12',['Transport network planning for urban agglomerations','城市群交通布局思路研究'],['Ministry of Transport of China · Team member','中华人民共和国交通运输部 · 参与']]
+ ['2027.01 – 2029.12',['NSFC Young Scientists Fund (C)','国家自然科学基金青年科学基金项目（C类）'],['Travel utility and the balance of supply and demand when high-speed maglev enters a transport corridor','高速磁浮接入交通走廊的出行效用重构与供需适配方法'],['National Natural Science Foundation of China · No. 52602551','国家自然科学基金委员会 · 52602551']],
+ ['2025.12 – 2027.11',['Shanghai Pujiang Project (Category A)','上海市白玉兰人才计划浦江项目（A类）'],['Assessing and managing flexibility in car travel using multiple sources of spatial and temporal data','融合多源时空数据的小汽车出行可调节性与调节方法研究'],['Shanghai Municipal Science and Technology Commission · No. 25PJA142','上海市科学技术委员会 · 25PJA142']],
+ ['2026.05 – 2029.05',['Shanghai Magnolia Talent Program · Young Talent Project','上海市白玉兰人才计划青年项目'],null,['Shanghai Municipal Science and Technology Commission','上海市科学技术委员会']],
+ [['Completed','已结题'],['Planning and engineering strategy for the State Key Laboratory of High-Speed Maglev Transportation Technology','高速磁浮运载技术全国重点实验室建设规划与工程化推进策略'],null,['CRRC Qingdao Sifang · Core team member','中车青岛四方机车车辆股份有限公司 · 主要参与']],
+ ['2024.09 – 2025.06',['The future of high-speed ground transportation','面向未来的地面高速交通发展研究'],null,['China International Engineering Consulting Corporation · Team member','中国国际工程咨询有限公司 · 参与']],
+ ['2021.07 – 2022.11',['Integrated transport planning and the 14th Five-Year Action Plan for Jiading New Town, Shanghai','上海嘉定新城综合交通规划和“十四五”行动方案'],null,['Jiading District Transportation Commission · Team member','上海市嘉定区交通委员会 · 参与']],
+ ['2020.09 – 2020.12',['Transport network planning for urban agglomerations','城市群交通布局思路研究'],null,['Ministry of Transport of China · Team member','中华人民共和国交通运输部 · 参与']]
 ];
 const awards = [
  ['2026.05',['Selected for the Shanghai High-Level Overseas Talent Program','入选上海市海外高层次人才计划'],['Young Talent Project, Shanghai Magnolia Talent Program','上海市白玉兰人才计划青年项目']],
@@ -153,7 +153,7 @@ function side(){
   const icon='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9">'+(s.length>2?s:'<rect width="24" height="24" rx="'+(s==='iD'?12:3)+'" fill="currentColor" stroke="none"/><text x="12" y="17" font-size="'+16+'" fill="white" stroke="none" text-anchor="middle" font-weight="bold">'+s+'</text>')+'</svg>';
   return '<li>'+(url?ext(url,icon+name):'<span>'+icon+name+'</span>')+'</li>';
  }).join('');
- return '<a href="#home"><img class="portrait" src="'+asset('jihao-deng.webp')+'" alt="Jihao Deng · 邓吉浩" width="175" height="175"></a><div><h3>'+t('Jihao (Alex) Deng','邓吉浩')+'</h3><p>'+t('Intelligent track maintenance, <span class="keep">transport systems planning,</span> <span class="keep">travel behavior</span>','<span class="keep">轨道智能运维、</span><span class="keep">交通系统规划、</span><span class="keep">出行行为</span>')+'</p></div><button class="follow" aria-expanded="false">'+t('Follow','联系我')+'</button><div class="contacts"><ul>'+items+'</ul><div class="visit-slot">'+globe()+'</div></div>';
+ return '<a href="#home"><img class="portrait" src="'+asset('jihao-deng.webp')+'" alt="Jihao Deng · 邓吉浩" width="175" height="175"></a><div><h3>'+t('Jihao (Alex) Deng','邓吉浩')+'</h3><p>'+t('Intelligent track maintenance, <span class="keep">transport systems planning,</span> <span class="keep">travel behavior</span>','<span class="keep">轨道智能运维、</span><span class="keep">交通系统规划、</span><span class="keep">出行行为</span>')+'</p></div><button class="follow" aria-expanded="false">'+t('Follow','联系我')+'</button><div class="contacts"><ul>'+items+'</ul></div><div class="visit-slot">'+globe()+'</div>';
 }
 // Centroids are for displaying country or region totals only. No visitor locations.
 const regionPositions={"AD":[241.8,59.7],"AE":[306.8,87.2],"AF":[319.1,72.4],"AG":[162.8,97.2],"AI":[161.4,95.5],"AL":[263.3,61.7],"AM":[292.5,63.1],"AO":[262.0,140.2],"AR":[162.4,174.0],"AS":[25.8,143.1],"AT":[255.8,52.4],"AU":[405.0,159.8],"AW":[152.0,103.9],"AX":[260.7,35.0],"AZ":[295.6,63.0],"BA":[260.4,57.3],"BB":[165.1,103.0],"BD":[351.3,87.2],"BE":[245.1,48.0],"BF":[237.8,104.2],"BG":[269.1,59.4],"BH":[302.0,83.5],"BI":[277.9,127.2],"BJ":[242.9,108.1],"BL":[161.6,96.0],"BM":[162.0,74.7],"BN":[385.4,115.3],"BO":[159.2,146.8],"BQ":[154.1,104.4],"BR":[173.2,138.1],"BS":[144.1,86.2],"BT":[350.5,81.9],"BW":[269.4,154.7],"BY":[270.4,44.0],"BZ":[129.2,97.0],"CA":[132.9,38.2],"CC":[361.9,140.1],"CD":[269.9,126.4],"CF":[265.8,112.6],"CG":[259.2,123.4],"CH":[249.2,53.5],"CI":[232.9,111.1],"CK":[41.9,153.4],"CL":[155.3,177.1],"CM":[256.0,113.9],"CN":[363.1,68.4],"CO":[147.5,116.5],"CR":[133.9,107.6],"CU":[142.2,90.5],"CV":[210.5,100.3],"CW":[153.2,104.4],"CX":[373.2,137.5],"CY":[279.4,70.9],"CZ":[257.0,49.3],"DE":[251.3,47.4],"DJ":[293.5,105.0],"DK":[249.9,40.3],"DM":[163.1,99.8],"DO":[152.2,94.5],"DZ":[243.2,80.8],"EC":[140.7,124.4],"EE":[267.1,37.0],"EG":[276.5,83.3],"EH":[225.1,86.5],"ER":[288.4,99.6],"ES":[235.8,62.9],"ET":[289.9,109.5],"FI":[266.2,29.2],"FJ":[462.1,148.4],"FK":[174.7,197.9],"FM":[431.8,111.4],"FO":[233.1,32.5],"FR":[242.6,53.8],"GA":[254.8,123.2],"GB":[237.1,43.5],"GD":[162.3,104.6],"GE":[290.3,60.2],"GF":[173.8,115.0],"GG":[237.2,49.7],"GH":[238.4,110.6],"GI":[233.6,69.1],"GL":[202.2,16.6],"GM":[220.6,102.5],"GN":[226.1,106.9],"GP":[163.0,98.4],"GQ":[253.1,119.8],"GR":[266.4,64.4],"GS":[200.5,201.5],"GT":[126.8,99.2],"GU":[421.8,102.5],"GW":[221.0,104.6],"GY":[165.4,115.2],"HK":[381.2,89.5],"HN":[131.4,100.5],"HR":[257.8,56.8],"HT":[150.1,94.4],"HU":[261.8,52.9],"ID":[384.4,122.6],"IE":[231.3,44.5],"IL":[281.9,76.0],"IM":[235.2,43.1],"IN":[338.3,88.6],"IO":[331.5,133.0],"IQ":[292.5,73.6],"IR":[305.3,74.4],"IS":[221.3,28.5],"IT":[254.0,58.3],"JE":[237.7,50.1],"JM":[143.6,95.6],"JO":[284.4,76.3],"JP":[402.6,69.2],"KE":[287.9,121.3],"KG":[326.6,61.2],"KH":[371.9,103.6],"KI":[459.1,120.1],"KM":[294.5,139.4],"KN":[161.7,96.8],"KP":[388.5,63.2],"KR":[391.6,68.6],"KW":[297.8,79.1],"KY":[138.7,93.9],"KZ":[315.5,51.5],"LA":[369.3,95.2],"LB":[282.9,72.3],"LC":[163.4,101.7],"LI":[250.7,53.0],"LK":[341.9,110.9],"LR":[228.1,112.8],"LS":[274.2,165.8],"LT":[265.6,41.6],"LU":[246.6,49.3],"LV":[266.4,39.5],"LY":[262.0,82.5],"MA":[229.8,78.3],"MC":[248.5,58.0],"MD":[272.0,52.9],"ME":[262.2,59.3],"MF":[161.3,95.7],"MG":[298.1,150.6],"MH":[456.3,111.7],"MK":[265.2,61.0],"ML":[235.6,96.9],"MM":[359.7,91.4],"MN":[356.3,53.5],"MO":[380.5,89.6],"MP":[422.6,99.9],"MQ":[163.4,100.8],"MR":[227.2,92.6],"MS":[162.2,97.7],"MT":[257.2,69.4],"MU":[311.4,151.8],"MV":[333.0,116.1],"MW":[283.0,141.5],"MX":[113.6,87.1],"MY":[385.2,117.0],"MZ":[284.3,147.5],"NA":[261.2,154.7],"NC":[445.2,153.4],"NE":[251.6,96.8],"NF":[444.2,164.9],"NG":[250.1,108.2],"NI":[133.1,103.4],"NL":[246.0,45.7],"NO":[252.2,29.1],"NP":[342.4,80.7],"NR":[451.4,123.0],"NU":[28.4,150.1],"NZ":[435.6,186.9],"OM":[309.6,92.0],"PA":[138.9,109.7],"PE":[146.1,135.7],"PF":[53.3,147.9],"PG":[422.4,132.0],"PH":[392.2,99.1],"PK":[324.2,78.2],"PL":[261.2,45.9],"PM":[176.4,53.2],"PN":[80.1,159.0],"PR":[157.1,95.5],"PS":[282.5,75.3],"PT":[230.6,63.9],"PW":[409.9,111.5],"PY":[167.9,156.4],"QA":[302.9,85.0],"RE":[308.8,152.9],"RO":[268.3,54.9],"RS":[263.8,57.2],"RU":[341.6,32.9],"UA":[274.8,50.2],"RW":[277.9,125.2],"SA":[294.8,86.8],"SB":[440.9,133.8],"SC":[310.2,129.1],"SD":[277.4,98.8],"SE":[256.8,31.4],"SG":[371.5,120.3],"SH":[232.9,145.6],"SI":[256.9,54.5],"SJ":[254.0,12.9],"SK":[261.8,50.8],"SL":[225.1,109.7],"SM":[254.3,57.7],"SN":[221.8,101.2],"SO":[297.9,115.3],"SR":[169.2,116.2],"SS":[278.2,111.5],"ST":[248.5,121.7],"SV":[128.4,102.1],"SX":[161.4,95.7],"SY":[286.0,70.7],"SZ":[278.5,161.1],"TC":[151.8,90.7],"TD":[263.3,99.7],"TF":[317.5,194.5],"TG":[241.3,109.9],"TH":[366.6,100.2],"TJ":[323.5,65.5],"TK":[24.0,136.0],"TL":[399.0,135.1],"TM":[309.5,64.7],"TN":[251.4,72.0],"TO":[22.7,153.2],"TR":[281.5,64.9],"TT":[162.7,106.9],"TV":[466.2,134.7],"TW":[389.2,87.4],"TZ":[283.9,131.4],"UG":[281.0,120.3],"UM":[23.8,80.7],"US":[124.0,64.1],"UY":[172.7,170.4],"UZ":[313.3,60.8],"VA":[254.4,60.6],"VC":[163.1,102.9],"VE":[156.4,111.7],"VG":[159.5,95.1],"VI":[159.0,95.3],"VN":[374.9,98.8],"VU":[449.1,144.6],"WF":[18.7,141.7],"WS":[24.4,142.5],"YE":[299.5,98.9],"YT":[296.9,141.0],"ZA":[270.5,164.8],"ZM":[274.8,141.9],"ZW":[277.1,150.0],"XK":[264.1,59.6]};
@@ -169,8 +169,9 @@ function globe(large=false){
  const map='<span class="atlas"><img src="'+asset('world.svg')+'" width="480" height="212" alt=""><svg viewBox="0 0 480 212" aria-hidden="true">'+markers+'</svg></span>';
  const label=t('Visitor map','访客地图');
  const counts='<span class="totals"><span><b>'+n(count)+'</b> '+t(count===1?'visit':'visits','次访问')+'</span><span><b>'+n(traffic?regions.length:null)+'</b> '+t(regions.length===1?'region':'regions','个地区')+'</span></span>';
- if(!large)return '<button class="reach" type="button" aria-haspopup="dialog"><span class="map-head">'+label+expandIcon+'</span>'+map+counts+'</button>';
- const message=mapState==='preview'?t('Local preview. Visit and region counts will appear when the counter is connected.','当前为预览状态。接入统计服务后，将显示累计访问次数和来源地区数。'):
+ const status=mapState==='online'?counts:'<span class="map-status">'+(mapState==='error'?t('Counts unavailable','统计暂时无法获取'):mapState==='loading'?t('Loading…','正在加载…'):t('Counting not enabled','访问统计尚未启用'))+'</span>';
+ if(!large)return '<button class="reach" type="button" aria-haspopup="dialog"><span class="map-head">'+label+expandIcon+'</span>'+map+status+'</button>';
+ const message=mapState==='preview'?t('Visitor counting is not enabled yet.','访问统计尚未启用。'):
   mapState==='error'?t('Visit counts are temporarily unavailable.','访问统计暂时无法获取。'):
   mapState==='loading'?t('Loading visit counts…','正在获取访问统计…'):
   t('Each marker represents a country or region, not a precise location. Repeat visits in the same tab count once per 30 minutes.','标记表示访问来源所在的国家或地区。同一标签页 30 分钟内的访问计为一次。');
@@ -181,9 +182,9 @@ function globe(large=false){
  }
  return '<div class="detail-map">'+map+counts+'<p>'+message+'</p>'+names+'</div>';
 }
-const mobileMap=()=>'<div class="visit-slot visit-phone">'+globe()+'</div>';
 function updateMap(){
- for(const el of document.querySelectorAll('.visit-slot')) el.innerHTML=globe();
+ const slot=document.querySelector('.visit-slot');
+ if(slot)slot.innerHTML=globe();
  if(document.querySelector('dialog[open] .detail-map'))document.querySelector('#picture').innerHTML=globe(true);
 }
 async function loadVisits(){
@@ -192,7 +193,7 @@ async function loadVisits(){
  const key='jd.visit.time',now=Date.now();
  let record=true;
  try {const last=Number(sessionStorage.getItem(key));record=!last||now<last||now-last>=1800000}catch{}
- mapState='loading';
+ mapState='loading';updateMap();
  try{
   const response=await fetch(api,{method:record?'POST':'GET',mode:'cors',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(6500)});
   if(!response.ok)throw Error();
@@ -288,37 +289,29 @@ function timeline(rows){
 const grantPage=()=>'<h1>'+t('Grants','科研项目')+'</h1><h2>'+t('Principal investigator','主持项目')+'</h2>'+timeline(grants.slice(0,3))+'<h2>'+t('Collaborative projects','参与项目')+'</h2>'+timeline(grants.slice(3));
 const awardPage=()=>'<h1>'+t('Awards and honors','荣誉奖励')+'</h1>'+timeline(awards);
 const labSite='https://magway.tongji.edu.cn/';
-const labPhotos=[
- ['magway-group.jpg',['Group photo','课题组合影'],['Members of the group waving from a lakeside terrace','课题组成员在湖畔平台上挥手']],
- ['magway-campus.jpg',['On campus','校园一景'],['Willows and buildings beside the lake at Tongji University','同济大学湖畔的垂柳和建筑']],
- ['magway-lake.jpg',['Campus at dusk','校园暮色'],['A campus building reflected in the lake at dusk','傍晚的校园建筑与湖面倒影']]
-];
-let labIndex=0;
 function labPhoto(){
- const [file,caption,alt]=labPhotos[labIndex];
- return ext(labSite,'<img src="'+asset(file)+'" width="1920" height="680" alt="'+loc(alt)+'">','lab-photo')+
-  '<div class="lab-caption"><b>MagWay Lab</b><span>'+loc(caption)+'</span><small>0'+(labIndex+1)+' / 0'+labPhotos.length+'</small></div>';
+ return ext(labSite,'<img src="'+asset('magway-group.jpg')+'" width="1920" height="680" alt="'+t('Members of the group waving from a lakeside terrace','课题组成员在湖畔平台上挥手')+'">','lab-photo')+
+  '<figcaption class="lab-caption"><b>MagWay Lab</b><span>'+t('Group photo','课题组合影')+'</span></figcaption>';
 }
 function team(){
  const link=(path,en,zh)=>ext(labSite+path,t(en,zh));
  const group=link('','Maglev Guideway Technology and Intelligent Maintenance Research Group','磁浮轨道技术及智能运维课题组');
- const arrow='<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 10h12m-6-6 6 6-6 6"/></svg>';
- const controls=[-1,1].map(step=>'<button type="button" data-photo="'+step+'" aria-label="'+(step<0?t('Previous photo','上一张照片'):t('Next photo','下一张照片'))+'">'+arrow+'</button>').join('');
- const ye=link('info/1003/1064.htm','Feng Ye','叶丰');
- const zeng=link('info/1003/1065.htm','Guofeng Zeng','曾国锋');
+ const center=ext('https://nmtc.tongji.edu.cn/',t('National Maglev Transportation Engineering Research and Development Center','国家磁浮交通工程技术研究中心'));
+ const ye=t('Dr. ','')+link('info/1003/1064.htm','Feng Ye','叶丰')+t('','博士');
+ const zeng=t('Dr. ','')+link('info/1003/1065.htm','Guofeng Zeng','曾国锋')+t('','博士');
  const summary=t('I conduct research and teach as a member of the '+group+' at Tongji University. I also supervise undergraduate and graduate research within the group.',
  '我在同济大学'+group+'开展科研和教学工作，并指导本科生和研究生参与课题研究。');
- const history=t('Our group was founded during construction of the Shanghai Maglev Demonstration Line. We study maglev infrastructure at the National Maglev Transportation Engineering R&amp;D Center and the State Key Laboratory of High-Speed Maglev Transportation Technology. For over two decades, our faculty and engineers have worked together on girder and switch design, vehicle–guideway dynamics and long-term monitoring of operating lines.',
- '课题组成立于上海高速磁浮示范线建设期间，依托国家磁浮交通工程技术中心和高速磁浮运载技术全国重点实验室开展磁浮基础设施研究。二十多年来，团队的教师和工程师共同研制轨道梁与道岔，研究车轨相互作用，并持续跟踪运营线路的轨道状态。');
+ const history=t('Our group was founded during construction of the Shanghai Maglev Demonstration Line. We study maglev infrastructure at the '+center+' and the State Key Laboratory of High-Speed Maglev Transportation Technology. For over two decades, our faculty and engineers have worked together on girder and switch design, vehicle–guideway dynamics and long-term monitoring of operating lines.',
+ '课题组成立于上海高速磁浮示范线建设期间，依托'+center+'和高速磁浮运载技术全国重点实验室开展磁浮基础设施研究。二十多年来，团队的教师和工程师共同研制轨道梁与道岔，研究车轨相互作用，并持续跟踪运营线路的轨道状态。');
  const girder=t('In 2008, a full-scale guideway girder designed under the leadership of '+ye+' entered service on the fastest section of the Shanghai line. Engineers cast the functional sections and the girder as one concrete unit, replacing separate steel components and connectors.',
  '2008 年，'+ye+'主持研制的足尺整体轨道梁在上海示范线最高速度区段投入运营。研制团队将功能区与梁体整体浇筑，取代原复合梁的钢制功能件及连接件。');
  const survey=t(zeng+' led the development of equipment that measures guideway alignment from a train traveling at 430 km/h. Using 15 years of data from the Shanghai line, the group also derived irregularity spectra for the stator and guidance surfaces to assess how guideway quality changes over time.',
  zeng+'主持研制的设备可在列车以 430 km/h 运行时测量轨道线形。团队还利用上海示范线 15 年的实测数据，建立了定子面和导向面不平顺谱，用于评估轨道质量及其变化。');
  return '<div class="lab-head"><h1>'+t('Research Team','研究团队')+'</h1>'+ext(labSite,t('Group website','课题组官网')+' <span aria-hidden="true">↗</span>')+'</div>'+
- '<figure class="lab-window" aria-label="'+t('Photos from the group website','课题组官网图片')+'"><div class="lab-slide" aria-live="polite" aria-atomic="true">'+labPhoto()+'</div><div class="lab-controls">'+controls+'</div></figure>'+
+ '<figure class="lab-window">'+labPhoto()+'</figure>'+
  '<div class="lab-intro"><p>'+summary+'</p><p>'+history+'</p></div>'+
- '<section class="lab-work"><h2>'+t('From girder design to high-speed inspection','从轨道梁研制到高速检测')+'</h2><div class="lab-pair">'+
- '<figure><img loading="lazy" src="'+asset('magway-guideways.jpg')+'" width="1786" height="1140" alt="'+t('Elevated maglev guideway, train and test track','磁浮高架线路、列车与试验轨道')+'"><figcaption>'+t('Photos courtesy of ','图片来源 · ')+link('','MagWay Lab, Tongji University','同济大学磁浮轨道技术及智能运维课题组')+'</figcaption></figure>'+
+ '<section class="lab-work"><h2>'+t('From engineering development to in-service inspection','从工程研制到运维检测')+'</h2><div class="lab-pair">'+
+ '<figure><img loading="lazy" src="'+asset('magway-guideways.jpg')+'" width="1786" height="1140" alt="'+t('Elevated maglev guideway, train and test track','磁浮高架线路、列车与试验轨道')+'"><figcaption>'+t('Photos courtesy of ','图片来源 · ')+t('MagWay Lab, Tongji University','同济大学磁浮轨道技术及智能运维课题组')+'</figcaption></figure>'+
  '<div><h3>'+t('A new girder for the Shanghai line','上海示范线上的整体轨道梁')+'</h3><p>'+girder+'</p><h3>'+t('Measuring alignment from a moving train','高速运行中的轨道线形检测')+'</h3><p>'+survey+'</p></div></div></section>'+
  '<div class="lab-links">'+[link('jstd.htm','Faculty and engineers','教师与工程师'),link('cgzs/jjxm.htm','Funded projects','基金项目'),link('cgzs/lwjzz.htm','Publications','论文与著作'),link('cgzs/hjcg.htm','Group awards','团队获奖成果')].join('')+'</div>';
 }
@@ -432,6 +425,49 @@ function network(){
 function start(){
  const $=s=>document.querySelector(s), main=$('main'),dialog=$('dialog'),nav=$('#nav'),aside=$('aside');
  try{cn=localStorage.getItem('jihaoLanguage')==='zh'}catch{}
+ const compact=matchMedia('(max-width:925px)'), narrow=matchMedia('screen and (max-width:730px)');
+ const placeMap=()=>{(compact.matches?main:aside).append($('.visit-slot'))};
+ compact.addEventListener('change',placeMap);
+ let selected=0;
+ function layoutOverview(){
+  const box=$('.overview');
+  if(!box)return;
+  const panels=[...box.querySelectorAll('section')];
+  box.querySelector('.overview-tabs')?.remove();
+  for(const panel of panels){
+   for(const attr of ['hidden','role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
+  }
+  if(!narrow.matches)return;
+  const bar=document.createElement('div');
+  bar.className='overview-tabs';
+  bar.setAttribute('role','tablist');
+  bar.setAttribute('aria-label',t('Research overview','研究概览'));
+  bar.innerHTML=panels.map((panel,i)=>'<button type="button" role="tab" id="area-'+i+'" aria-controls="panel-'+i+'">'+plates[i]+'<span>'+loc(overview[i][0])+'</span></button>').join('');
+  box.prepend(bar);
+  const tabs=[...bar.children];
+  function select(i){
+   selected=i;
+   tabs.forEach((tab,j)=>{
+    tab.setAttribute('aria-selected',String(i===j));
+    tab.tabIndex=i===j?0:-1;
+    panels[j].hidden=i!==j;
+   });
+  }
+  panels.forEach((panel,i)=>{
+   panel.id='panel-'+i;
+   panel.setAttribute('role','tabpanel');
+   panel.setAttribute('aria-labelledby',tabs[i].id);
+   panel.tabIndex=0;
+   tabs[i].onclick=()=>select(i);
+   tabs[i].onkeydown=e=>{
+    const next={ArrowLeft:(i+2)%3,ArrowRight:(i+1)%3,Home:0,End:2}[e.key];
+    if(next===undefined)return;
+    e.preventDefault();select(next);tabs[next].focus();
+   };
+  });
+  select(selected);
+ }
+ narrow.addEventListener('change',layoutOverview);
  const top=()=>window.scrollTo({top:0,behavior:'instant'});
  const toggle=(el,button,on)=>{el.classList.toggle('open',on);button.setAttribute('aria-expanded',String(on))};
  const go=anchor=>{
@@ -457,8 +493,9 @@ function start(){
   $('#menu').ariaLabel=t('Menu','菜单');$('#topBtn').ariaLabel=t('Back to top','返回顶部');$('dialog button').ariaLabel=t('Close','关闭');
   aside.classList.remove('open');aside.innerHTML=side();
   $('footer .container').innerHTML=foot();
-  main.innerHTML=pages[page]()+mobileMap();
-  if(page==='home')network();
+  main.innerHTML=pages[page]();
+  placeMap();
+  if(page==='home'){layoutOverview();network()}
   go(anchor);
  }
  document.addEventListener('click',e=>{
@@ -470,11 +507,7 @@ function start(){
   if(anchor&&anchor.hash===location.hash&&anchor.getAttribute('href').startsWith('#')){e.preventDefault();go(location.hash.split('/')[1])}
   if(e.target===dialog)dialog.close();
   if(!button)return;
-  const {lang,zoom,photo}=button.dataset;
-  if(photo){
-   labIndex=(labIndex+Number(photo)+labPhotos.length)%labPhotos.length;
-   $('.lab-slide').innerHTML=labPhoto();
-  }
+  const {lang,zoom}=button.dataset;
   if(lang&&lang!==t('en','zh')){
    cn=lang==='zh';
    try{localStorage.setItem('jihaoLanguage',lang)}catch{}
